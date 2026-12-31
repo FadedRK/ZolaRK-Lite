@@ -1,0 +1,17 @@
+{
+ "name": "ZolaRK Lite",
+ "description": "Lightweight Zalo tweak source for jinsb 2.0 (anti-recall, privacy guards, ad blocking, and clean inbox).",
+ "packages": [
+  {
+   "id": "com.fadedrk.zolarklite",
+   "name": "ZolaRK Lite",
+   "version": "1.0.0",
+   "author": "FadedRK",
+   "description": "Lightweight Zalo tweak for jinsb 2.0: anti-recall (text & media), privacy guards (block seen/delivered receipts, hide typing, anonymous story view), ad blocking, and zCloud banner removal.",
+   "section": "Apps",
+   "app": "vn.com.vng.zingalo",
+   "file": "packages/com.fadedrk.zolarklite-1.0.0.json",
+   "sha256": "8130a1057df814d47a582620bd0e79fa96d34413e19f4d80f1efa93db0e11515"
+  }
+ ]
+}

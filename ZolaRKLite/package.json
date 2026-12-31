@@ -1,0 +1,18 @@
+{
+  "id": "com.fadedrk.zolarklite",
+  "name": "ZolaRK Lite",
+  "version": "1.0.0",
+  "author": "FadedRK",
+  "section": "Apps",
+  "app": "vn.com.vng.zingalo",
+  "description": "Lightweight Zalo tweak for jinsb 2.0: anti-recall (text & media), privacy guards (block seen/delivered receipts, hide typing, anonymous story view), ad blocking, and zCloud banner removal.",
+  "prefs": [
+    { "key": "antiRecall", "title": "Anti-Recall (Text & Media)", "kind": "switch", "default": true },
+    { "key": "blockSeen", "title": "Block Read Receipts (Seen)", "kind": "switch", "default": false },
+    { "key": "blockDelivery", "title": "Block Delivery Receipts", "kind": "switch", "default": false },
+    { "key": "hideTyping", "title": "Hide Typing Indicator", "kind": "switch", "default": false },
+    { "key": "anonymousStory", "title": "View Stories Anonymously", "kind": "switch", "default": false },
+    { "key": "noads", "title": "Block Ads (Inbox, Diary & Stories)", "kind": "switch", "default": true },
+    { "key": "hideBanners", "title": "Hide zCloud & Promo Banners", "kind": "switch", "default": true }
+  ]
+}
