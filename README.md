@@ -1,16 +1,21 @@
-# ZolaRK Lite (jinsb 2.0)
+# ZolaRK Lite (jinsb 2.0.1+)
 
-Lightweight pure-logic Zalo (`vn.com.vng.zingalo`) tweak plugin for **[jinsb 2.0](https://github.com/34306/jinsb)**.
+Lightweight pure-logic **Zalo** (`vn.com.vng.zingalo`) tweak plugin and online source for **[jinsb 2.0.1+](https://github.com/34306/jinsb)**.
+
+- **Target App**: Zalo (`vn.com.vng.zingalo`, iOS)
+- **Supported Framework**: jinsb `2.0.1` / `2.0.2`+ (App Engine)
 
 ## Add Source in jinsb (One-Tap Install & Updates)
 
-Open **jinsb** → **Sources** → **Add Source**, and paste:
+Open **jinsb** → **Sources** → **`+` (Add a source)**, and paste:
 
 ```text
 https://raw.githubusercontent.com/FadedRK/ZolaRK-Lite/main/repo.json
 ```
 
-Then install **ZolaRK Lite**, go to the **Apps** tab, select **Zalo**, and tap **Inject**.
+*(You can also paste the directory URL `https://raw.githubusercontent.com/FadedRK/ZolaRK-Lite/main` — jinsb automatically resolves `repo.json`.)*
+
+Then tap **GET** on **ZolaRK Lite**, switch to the **Apps** tab, select **Zalo**, and tap **Inject**.
 
 ## Features (Hot-Switchable in jinsb Settings)
 
